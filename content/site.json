@@ -1,0 +1,22 @@
+{
+  "name": "Kingdom Kids Academy LLC",
+  "displayName": "Kingdom Kids Academy",
+  "tagline": "A little place for big beginnings.",
+  "license": "K830057496",
+  "address": "19112 US Hwy 77, Thackerville, OK 73459",
+  "phone": "580-238-2020",
+  "phoneHref": "+15802382020",
+  "email": "academy.kingdomkids23@gmail.com",
+  "hours": "Monday–Friday · 6:00 AM–6:00 PM",
+  "qualityLevel": "Oklahoma 3-Star level",
+  "capacity": 60,
+  "subsidyAccepted": true,
+  "ages": ["Infants (0–11 months)", "Toddlers (12–23 months)", "Preschool (2–4 years)", "School age (5+ years)"],
+  "facebookUrl": "https://www.facebook.com/p/Kingdom-Kids-Academy-61568578288625/",
+  "facebookVerified": false,
+  "stateProviderUrl": "https://childcarefind.okdhs.org/providers/K830057496",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=19112+US+Hwy+77+Thackerville+OK+73459",
+  "showDirector": false,
+  "director": "",
+  "enrollmentMessage": "Please contact the center for current availability, tuition, policies, and tours."
+}
